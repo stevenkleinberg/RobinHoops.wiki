@@ -40,7 +40,7 @@
 # Four Full Features
 
 ## Live Updated Player Values
-### I would like to have the players values and stats be able to be updated Live during games through the [NBA-API](https://rapidapi.com/api-sports/api/api-nba).
+I would like to have the players values and stats be able to be updated Live during games through the [NBA-API](https://rapidapi.com/api-sports/api/api-nba).
 - C: Live stats and values would be created when a player begins a game
 - R: Live stats and values would be shown on the individual Player page.
 - U: Live stats would be updated Periodically During the length of the players game.
