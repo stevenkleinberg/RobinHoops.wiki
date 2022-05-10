@@ -41,17 +41,17 @@
 
 ## Live Updated Player Values
 I would like to have the players values and stats be able to be updated Live during games through the [NBA-API](https://rapidapi.com/api-sports/api/api-nba).
-	-C: Live stats and values would be created when a player begins a game
-	-R: Live stats and values would be shown on the individual Player page.
-	-U: Live stats would be updated Periodically During the length of the players game.
-	-D: Live stats would be deleted when the players game has ended.
+	- C: Live stats and values would be created when a player begins a game
+	- R: Live stats and values would be shown on the individual Player page.
+	- U: Live stats would be updated Periodically During the length of the players game.
+	- D: Live stats would be deleted when the players game has ended.
 
 ## Live Updated Team Values
 I would like to have the Teams values and scores be able to be updated Live during games through the [NBA-API](https://rapidapi.com/api-sports/api/api-nba).
-	-C: Live Scores and values would be created when a Team begins a game
-	-R: Live Scores and values would be shown on the individual Team page.
-	-U: Live Scores would be updated Periodically During the length of the Game.
-	-D: Live Scores would be deleted when the players game has ended. 
+	- C: Live Scores and values would be created when a Team begins a game
+	- R: Live Scores and values would be shown on the individual Team page.
+	- U: Live Scores would be updated Periodically During the length of the Game.
+	- D: Live Scores would be deleted when the players game has ended. 
 
 # Bonus Features
 
